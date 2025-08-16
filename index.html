@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Hub</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Study Hub</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Collapsible Section -->
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <!-- Dropdown -->
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Explore
+                            </a>
+
+                            <!-- Use dropdown-menu with a div inside for custom layout -->
+                            <ul class="dropdown-menu p-3" style="width: 700px; height: auto;">
+                                <div class="container">
+                                    <div class="row">
+                                        <!-- Column 1 -->
+                                        <div class="col-3">
+                                            <h6 class="fw-bold">Courses</h6>
+                                            <a class="dropdown-item" href="#">HTML</a>
+                                            <a class="dropdown-item" href="#">CSS</a>
+                                            <a class="dropdown-item" href="#">JavaScript</a>
+                                            <a class="dropdown-item" href="#">Bootstrap</a>
+                                            <a class="dropdown-item" href="#">React</a>
+                                            <a class="dropdown-item" href="#">Node.js</a>
+                                        </div>
+
+                                        <!-- Column 2 -->
+                                        <div class="col-3">
+                                            <h6 class="fw-bold">Specializations</h6>
+                                            <a class="dropdown-item" href="#">Web Dev</a>
+                                            <a class="dropdown-item" href="#">Data Science</a>
+                                            <a class="dropdown-item" href="#">AI & ML</a>
+                                        </div>
+
+                                        <!-- Column 3 -->
+                                        <div class="col-3 text-center">
+                                            <h6 class="fw-bold" style="align-items: center;">Other</h6>
+                                            <a class="dropdown-item" href="#">Free Courses</a>
+                                            <a class="dropdown-item" href="#">Career Paths</a>
+                                            <a class="dropdown-item" href="#">Trending Skills</a>
+                                        </div>
+
+                                        <!-- Column 4 -->
+                                        <div class="col-3">
+                                            <h6 class="fw-bold">Certifications</h6>
+                                            <a class="dropdown-item" href="#">Google</a>
+                                            <a class="dropdown-item" href="#">Meta</a>
+                                            <a class="dropdown-item" href="#">IBM</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </ul>
+                        </li>
+                        <!-- Other Links -->
+                        <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="./html/about.html" style="">About</a>
+                        <!-- <a class="nav-link" aria-current="page" href="#about" style="">About</a> -->
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="./html/coursesp.html">Courses</a>
+                        </li>
+                        <!-- <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                        </li> -->
+                        <li class="nav-item">
+                        <a class="nav-link" href="#">Login</a>
+                        </li>
+                    </ul>
+
+                    <!-- Search Bar -->
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" style="width: 300px;">
+                        <button class="btn custom-btn" type="submit" style="border-radius: 20px;"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </form>
+            </div>
+        </div>
+    </nav>
+     <!-- Home Page content -->
+    <div class="container mt-5">
+        <div class="row align-items-center">
+            <!-- Text Left -->
+            <div class="col-md-6">
+            <h2>Learn Without<br>
+                Limits</h2>
+            <p class="content-2">Achieve your goals with high-quality online learning — trusted by millions of learners worldwide</p>
+            </div>
+
+            <!-- Image Right -->
+            <div class="col-md-6 text-end">
+            <img src="https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/https://images.ctfassets.net/wp1lcwdav1p1/5CFC8u8XiXcbSOlVv6JZQx/4e6f898f57f9d798437b3aa22026e30b/CourseraLearners_C_Composition_Hillary_copy__3_.png?auto=format%2Ccompress&dpr=2&w=459&h=497&q=40" 
+                alt="Learning Image" class="img-fluid" />
+            </div>
+        </div>
+    </div>
+    <footer class="text-dark py-5">
+        <div class="container">
+            <div class="row">
+
+            <!-- Left:Description -->
+            <div class="col-md-4 mb-4">
+                <h4 class="fw-bold" id="about">Study Hub</h4>
+                <p>
+                Study Hub is the online learning platform that offers anyone, anywhere access to online courses videos from world-class experienced programmer's devloper's.
+                </p>
+                <p class="text-muted">@ 2025 Study Hub . All rights reserved.</p>
+
+                <!-- Certified Badge -->
+            </div>
+
+            <!-- Column 2: Coursera -->
+            <div class="col-md-2">
+                <h6 class="fw-bold">Study Hub</h6>
+                <ul class="list-unstyled">
+                <li><a href="./about.html" class="text-decoration-none text-dark">About</a></li>
+                <li><a href="./whatweoff.html" class="text-decoration-none text-dark">What We Offer</a></li>
+                <li><a href="#" class="text-decoration-none text-dark">Leadership</a></li>
+                <li><a href="./courses.html" class="text-decoration-none text-dark">Courses</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Community -->
+            <div class="col-md-2">
+                <h6 class="fw-bold">COMMUNITY</h6>
+                <ul class="list-unstyled">
+                <!-- <li><a href="#" class="text-decoration-none text-dark">Learners</a></li> -->
+                <li><a href="#" class="text-decoration-none text-dark">Partners</a></li>
+                <li><a href="#" class="text-decoration-none text-dark">Blog</a></li>
+                <li><a href="#" class="text-decoration-none text-dark">Tech Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Connect -->
+            <div class="col-md-2">
+                <h6 class="fw-bold">CONNECT</h6>
+                <ul class="list-unstyled">
+                <li><a href="https://www.linkedin.com/in/karan-talekar-06k/" class="text-decoration-none text-dark"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+
+                </ul>
+            </div>
+
+            <!-- Column 5: More -->
+            <div class="col-md-2">
+                <h6 class="fw-bold">MORE</h6>
+                <ul class="list-unstyled">
+                <li><a href="#" class="text-decoration-none text-dark">Investors</a></li>
+                <li><a href="#" class="text-decoration-none text-dark">Terms</a></li>
+                <li><a href="#" class="text-decoration-none text-dark">Privacy</a></li>
+                <li><a href="#" class="text-decoration-none text-dark">Help</a></li>
+                <li><a href="./contact.html" class="text-decoration-none text-dark">Contact</a></li>
+                <li><a href="#" class="text-decoration-none text-dark">Login</a></li>
+                </ul>
+            </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

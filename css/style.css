@@ -1,0 +1,85 @@
+nav{
+    background-color: #F5F5F7;
+    /* position: fixed; */
+}
+
+a{
+    color: #393E46;
+    border: 5px;
+}
+
+a:hover{
+    color: #3E3232;
+}
+
+.navbar-brand{
+    color:#B7B1F2;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* .col-3{
+  max-height: 400px;
+  overflow-y: 500px;
+} */
+
+/* Drop Down */
+.dropdown-item{
+    font-size: 17px;
+}
+
+/* Nav Bar item Size */
+.nav-item{
+    font-size: 20px;
+}
+
+/* Home Page content  */
+.col-md-6 h2{
+    font-weight: bolder;
+    font-size: 80px;
+    /* font-family: 'Courier New', Courier, monospace; */
+}
+div .content-2{
+    font-size: 35px;
+    /* font-family:; */
+}
+/* Home Page Image */
+.img-fluid{
+    /* float: right; */
+    height: 700px;
+
+}
+
+.carousel-item{
+    height: 630px;
+    /* position: fixed; */
+}
+
+footer{
+    background-color: #F5F5F7;
+}
+
+
+button .custom-btn{
+    border: black;
+    border-radius: 5px;
+}
+
+button,.custom-btn:hover{
+    background-color: #D2E0FB;
+}
+
+/* course -> htmlnts.html */
+
+iframe{
+    position: absolute;
+    align-items: center;
+    width:97%;
+    height:800px;
+    padding-left: 50px;
+    top: 10%;
+    border-radius: 10px;
+    display: flex;
+    gap: 30px;
+
+}

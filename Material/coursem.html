@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Course Materials</title>
+  <link rel="stylesheet" href="../css/material.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1><a href="../html/coursesp.html">Course Materials</a></h1>
+      <input type="text" id="searchBox" placeholder="Search materials..." onkeyup="filterMaterials()" />
+      <select id="typeFilter" onchange="filterMaterials()">
+        <option value="all">All Types</option>
+        <option value="pdf">PDF</option>
+        <!-- <option value="doc">DOC</option> -->
+        <option value="video">Video</option>
+      </select>
+    </header>
+
+    <div id="materialList" class="material-list">
+      <!-- Materials will be injected by JavaScript -->
+    </div>
+  </div>
+
+  <script src="../js/material.js"></script>
+</body>
+</html>
